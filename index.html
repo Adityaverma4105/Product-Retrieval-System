@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Retrieval System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>🛒 Product Retrieval System</h2>
+    <ul class="nav-menu">
+        <li><a href="#" onclick="showSection('home')">Home</a></li>
+        <li><a href="#" onclick="showSection('about')">About</a></li>
+        <li><a href="#" onclick="showSection('product')">Products</a></li>
+        <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="section active">
+    <h2>Welcome to TechBazar</h2>
+    <input type="text" id="search" placeholder="Enter product name">
+    <button onclick="searchProduct()">Search</button>
+    <div id="results"></div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>The Product Retrieval System is a comprehensive solution designed to help customers browse, search, and manage products across multiple categories. Our platform offers:</p>
+    <ul>
+        <li><strong>100+ Products:</strong> Vast collection spanning Electronics, Fashion, Home, Sports, Beauty, and more.</li>
+        <li><strong>Easy Search:</strong> Quick product search by name and category.</li>
+        <li><strong>Quality Ratings:</strong> Customer ratings to help make informed decisions.</li>
+        <li><strong>Competitive Pricing:</strong> Best prices on premium quality items.</li>
+        <li><strong>Customer Support:</strong> 24/7 support for all queries.</li>
+    </ul>
+    <p>Our mission is to provide a seamless shopping experience with reliable products and excellent service.</p>
+</section>
+
+<!-- Products Section -->
+<section id="product" class="section">
+    <h2>All Products</h2>
+    <div id="products-list"></div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Get in Touch</h3>
+            <p><strong>Email:</strong> support@productretrieval.com</p>
+            <p><strong>Phone No.:</strong> +1 (800) 123-4567</p>
+            <p><strong>Office Hours:</strong> Monday - Friday, 9:00 AM - 6:00 PM</p>
+        </div>
+        <div class="contact-form">
+            <h3>Send us a Message</h3>
+            <input type="text" id="contact-name" placeholder="Your Name">
+            <input type="email" id="contact-email" placeholder="Your Email">
+            <textarea id="contact-message" placeholder="Your Message" rows="5"></textarea>
+            <button onclick="sendMessage()">Send Message</button>
+            <div id="message-status"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2026 <strong>TechBazar.pvt.ltd</strong> - All Rights Reserved</p>
+    <p>Your One-Stop Shop for Quality Products</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
